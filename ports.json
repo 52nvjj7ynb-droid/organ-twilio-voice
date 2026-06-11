@@ -1,0 +1,12 @@
+{
+  "_README": "Typed ports manifest for the twilio-voice organ — the Lego stud (see CONNECTORS.md in the orchestrator). `name` is the literal wiring address: the key decide() reads under `state` (inputs) / writes under `output` (outputs). `type` is a name from the shared vocabulary `types.json`. Two ports connect iff their `type` matches. This organ introduces NO new type — `transcript`/`intent`/`matched_phrase` are `Str` and `recognized` is `Bool`, both already in the vocabulary.",
+  "organ": "organ-twilio-voice",
+  "inputs": [
+    {"name": "transcript", "type": "Str", "required": true}
+  ],
+  "outputs": [
+    {"name": "intent", "type": "Str"},
+    {"name": "matched_phrase", "type": "Str"},
+    {"name": "recognized", "type": "Bool"}
+  ]
+}
